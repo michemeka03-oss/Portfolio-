@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Michael Onuoha | Web Developer</title>
+<meta name="claude:search" content="Portfolio of a freelance web developer showing three client projects: a task platform with wallets, an online store and a digital product sales page. Minimal black and white design with an expandable project index and an email contact link.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f5f3;--ink:#0b0b0c;--muted:#5d5d62;--line:#0b0b0c;--accent:#c6f432;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b0c;--ink:#f2f2ee;--muted:#a0a0a6;--line:#f2f2ee}}
+:root[data-theme="dark"]{--bg:#0b0b0c;--ink:#f2f2ee;--muted:#a0a0a6;--line:#f2f2ee}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+.display{font-family:Syne,"Arial Black",system-ui,sans-serif}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 0;font-weight:600;font-size:.95rem}
+.avail{display:flex;align-items:center;gap:8px;color:var(--muted);font-weight:500}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 35%,transparent)}
+h1{font-family:Syne,"Arial Black",system-ui,sans-serif;font-weight:800;font-size:clamp(2.7rem,12.5vw,7.4rem);line-height:.95;letter-spacing:-.03em;margin:9vh 0 28px}
+.intro{font-size:1.2rem;max-width:34ch;margin:0 0 10vh}
+.intro b{font-weight:600}
+.label{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;font-weight:600}
+.index{border-top:2px solid var(--line)}
+details{border-bottom:2px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:22px 0}
+summary::-webkit-details-marker{display:none}
+.num{font-weight:600;color:var(--muted);font-size:.9rem}
+.title{font-family:Syne,"Arial Black",system-ui,sans-serif;font-weight:800;font-size:clamp(1.35rem,5.6vw,2.4rem);line-height:1.1;letter-spacing:-.015em}
+.title span{padding:0 .12em;margin:0 -.12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+details[open] .title span,summary:hover .title span{background:var(--accent);color:#0b0b0c}
+.kind{display:block;font-family:"Instrument Sans",system-ui,sans-serif;font-weight:500;font-size:.95rem;color:var(--muted);letter-spacing:0;margin-top:6px}
+.pm{width:26px;height:26px;position:relative;transition:transform .25s}
+.pm::before,.pm::after{content:"";position:absolute;background:var(--ink);inset:12px 0 auto 0;height:2px}
+.pm::after{inset:0 12px 0 auto;width:2px;height:auto}
+details[open] .pm{transform:rotate(45deg)}
+.body{padding:0 0 28px 54px;max-width:62ch}
+.body p{margin:0 0 14px}
+.body ul{margin:0 0 14px;padding:0;list-style:none}
+.body li{padding:7px 0;border-top:1px solid color-mix(in srgb,var(--line) 25%,transparent)}
+.stack{font-size:.9rem;color:var(--muted)}
+.can{display:grid;grid-template-columns:1fr;gap:0;border-top:2px solid var(--line);margin-bottom:0}
+@media(min-width:640px){.can{grid-template-columns:1fr 1fr;column-gap:40px}}
+.can div{padding:14px 0;border-bottom:2px solid var(--line);font-weight:600}
+section{margin-top:14vh}
+.mail{display:block;font-family:Syne,"Arial Black",system-ui,sans-serif;font-weight:800;font-size:clamp(1.25rem,6.1vw,3.4rem);line-height:1.1;letter-spacing:-.02em;color:var(--ink);text-decoration:none;overflow-wrap:anywhere;border-bottom:4px solid var(--accent);padding-bottom:10px}
+.mail:hover{background:var(--accent);color:#0b0b0c}
+.wa{display:inline-block;margin-top:26px;padding:14px 28px;border:2px solid var(--line);border-radius:999px;font-weight:600;color:var(--ink);text-decoration:none}
+.wa:hover{background:var(--accent);border-color:var(--accent);color:#0b0b0c}
+footer{margin-top:14vh;padding:22px 0 40px;border-top:2px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:.9rem;color:var(--muted)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pm{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><span class="display">Michael Onuoha</span><span class="avail"><i class="dot"></i>Open for projects</span></nav>
+
+<header>
+<h1>I build the websites people sign in to.</h1>
+<p class="intro"><b>Freelance web developer</b> in Lagos, Nigeria. Websites, online stores and web apps for clients anywhere in the world.</p>
+</header>
+
+<main>
+<p class="label">Selected work</p>
+<div class="index">
+<details open>
+<summary><span class="num">01</span><span class="title"><span>Veltra</span><em class="kind" style="font-style:normal">Task platform with wallets</em></span><i class="pm" aria-hidden="true"></i></summary>
+<div class="body">
+<p>People sign in with Google or email, complete small tasks and watch their earnings build in a personal wallet. The owner approves users and payouts from a private admin area.</p>
+<ul><li>Google and email sign-in</li><li>Personal wallet and task dashboard</li><li>Account activation step</li><li>Admin approvals page</li></ul>
+<p class="stack">HTML · CSS · JavaScript · Supabase</p>
+</div>
+</details>
+<details>
+<summary><span class="num">02</span><span class="title"><span>Bitcoin Merch</span><em class="kind" style="font-style:normal">Online store</em></span><i class="pm" aria-hidden="true"></i></summary>
+<div class="body">
+<p>A full online shop where customers search products, fill a cart and create accounts. Sale banners, shipping offers and a customer reviews section are easy to update.</p>
+<ul><li>Product search and cart</li><li>Customer accounts</li><li>Sale and shipping banners</li><li>Reviews section</li></ul>
+<p class="stack">Built for a client · Mobile friendly</p>
+</div>
+</details>
+<details>
+<summary><span class="num">03</span><span class="title"><span>Launch Your VA Career</span><em class="kind" style="font-style:normal">Sales page for a digital product</em></span><i class="pm" aria-hidden="true"></i></summary>
+<div class="body">
+<p>A focused one-page site that sells a PDF ebook. One clear message, one buy button, secure checkout through Payhip and instant delivery to the buyer.</p>
+<ul><li>Clear headline and single call to action</li><li>Secure Payhip checkout</li><li>Instant PDF delivery</li></ul>
+<p class="stack">Built for a client · Mobile friendly</p>
+</div>
+</details>
+</div>
+
+<section aria-labelledby="can">
+<p class="label" id="can">What I build</p>
+<div class="can">
+<div>Business websites</div><div>Online stores</div><div>Sales pages</div><div>Web apps with sign-in</div><div>Dashboards and admin panels</div><div>Supabase back ends</div>
+</div>
+</section>
+
+<section aria-labelledby="contact">
+<p class="label" id="contact">Start a project</p>
+<a class="mail" href="mailto:onuoha.webdesign@gmail.com">onuoha.webdesign@gmail.com</a>
+<a class="wa" href="https://wa.me/2349134184468">Chat on WhatsApp</a>
+</section>
+</main>
+
+<footer><span>© 2026 Michael Onuoha</span><span>Lagos, Nigeria</span></footer>
+</div>
+</body>
+</html>
